@@ -1,5 +1,5 @@
 # MRNA-Sequence-Analysis
-Bioinformatics project for DNA sequence analysis
+Bioinformatics project for sequence analysis
 🧬 mRNA Sequence Analysis Using Python
 
 📌 Project Overview
