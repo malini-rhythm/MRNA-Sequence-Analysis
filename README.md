@@ -4,7 +4,7 @@ Bioinformatics project for DNA sequence analysis
 
 📌 Project Overview
 
-This project is a basic Bioinformatics application developed using Python to perform DNA sequence analysis from a FASTA file.
+This project is a Bioinformatics application developed using Python to perform DNA sequence analysis from a FASTA file.
 
 The program analyzes the DNA sequence of the ACTB (Beta-actin) gene and generates a detailed sequence analysis report.
 
